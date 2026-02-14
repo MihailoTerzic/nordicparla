@@ -15,7 +15,7 @@ export default function Navigation() {
     { href: "/About", label: "Om Oss" },
     { href: "/Services", label: "Tjänster" },
     { href: "/Pricing", label: "Priser" },
-    { href: "/Gallery", label: "Galleri" },
+   // { href: "/Gallery", label: "Galleri" },
     { href: "/Contact", label: "Kontakt" },
   ];
 
