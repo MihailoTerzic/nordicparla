@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, X, Sparkles } from "lucide-react";
 import { useState } from "react";
+import Image from "next/image";
 
 export default function Navigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -31,12 +32,16 @@ export default function Navigation() {
             className="flex items-center space-x-2 cursor-pointer group"
             onClick={() => setIsMenuOpen(false)}
           >
-            <div className="bg-gradient-to-br from-blue-600 to-green-500 p-2 rounded-lg transform group-hover:scale-110 transition-transform">
-              <Sparkles className="w-6 h-6 text-white" />
-            </div>
+            <Image
+              src="/logo.jpg"
+              alt="Logo"
+              width={60}
+              height={60}
+              className="transition-transform duration-300 group-hover:rotate-12"/>
             <span className="text-2xl font-bold bg-gradient-to-r from-blue-900 to-green-600 bg-clip-text text-transparent">
               Nordic Pärla
             </span>
+            
           </Link>
 
           {/* Desktop menu */}
