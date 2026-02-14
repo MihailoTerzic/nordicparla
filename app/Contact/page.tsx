@@ -45,13 +45,13 @@ export default function Contact() {
     {
       icon: <MapPin className="w-6 h-6" />,
       title: 'Område',
-      content: 'Vi täcker hela Sverige',
+      content: 'Larsbergsvägen 11, 181 38 Lidingö',
       link: null,
     },
     {
       icon: <Clock className="w-6 h-6" />,
       title: 'Öppettider',
-      content: 'Mån-Fre: 8:00-18:00, Lör: 9:00-15:00',
+      content: 'Mån-Fre: 8:00-17:00',
       link: null,
     },
   ];
