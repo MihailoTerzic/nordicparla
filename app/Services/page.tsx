@@ -50,10 +50,10 @@ export default function Services() {
       description: 'Anpassade lösningar för specifika behov',
       features: [
         'Flyttstädning',
-        'Byggstädning',
+        
         'Fönsterputs',
-        'Mattvätt',
-        'Trädgårdsmöbler',
+        
+       
         'Event och mässstädning',
       ],
       color: 'from-blue-700 to-green-600',
