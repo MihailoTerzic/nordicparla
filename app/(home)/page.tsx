@@ -190,7 +190,42 @@ export default function Home() {
         </div>
       </section>
 
-  
+  <section className="py-20 bg-gradient-to-br from-blue-50 to-green-50">
+  <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div className="text-center mb-12">
+      <h2 className="text-4xl font-bold text-gray-900 mb-4">
+        Baserade i Lidingö – Arbetar i Stockholm
+      </h2>
+      <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+        Nordic Pärla är baserat i Lidingö men erbjuder professionella städtjänster
+        i flera områden runt Stockholm – alltid med samma höga kvalitet.
+      </p>
+    </div>
+
+    <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6 mb-10">
+      {[
+        'Lidingö',
+        'Gärdet',
+        'Östermalm',
+        'Djurgården',
+        'Solna',
+      ].map((area, index) => (
+        <div
+          key={index}
+          className="bg-white rounded-2xl p-6 text-center shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1"
+        >
+          <span className="text-lg font-semibold text-gray-900">{area}</span>
+        </div>
+      ))}
+    </div>
+
+    <p className="text-center text-gray-600 text-lg">
+      Bor du i ett annat område? Vi arbetar även utanför Stockholm – kontakta oss
+      för en kostnadsfri offert.
+    </p>
+  </div>
+</section>
+
     </div>
   );
 }

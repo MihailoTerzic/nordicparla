@@ -44,7 +44,7 @@ export default function Services() {
       ],
       color: 'from-blue-500 to-green-500',
     },
-    /*
+    
     {
       icon: <Wrench className="w-12 h-12" />,
       title: 'Specialstädning',
@@ -59,7 +59,7 @@ export default function Services() {
       ],
       color: 'from-blue-700 to-green-600',
     },
-    */
+    
   ];
 
   const process = [

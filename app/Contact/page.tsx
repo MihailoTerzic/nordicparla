@@ -311,6 +311,39 @@ export default function Contact() {
   </div>
 </section>
 
+<section className="py-20 bg-white">
+  <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div className="text-center mb-12">
+      <h2 className="text-4xl font-bold text-gray-900 mb-4">
+        Vi Arbetar i Stockholm
+      </h2>
+      <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+        Vi är baserade i Lidingö och arbetar regelbundet i flera områden runt Stockholm – men erbjuder städtjänster i hela Sverige.
+      </p>
+    </div>
+
+    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+      {[
+        'Lidingö',
+        'Gärdet',
+        'Östermalm',
+        'Djurgården',
+        'Solna',
+      ].map((area, index) => (
+        <div
+          key={index}
+          className="bg-gradient-to-br from-blue-50 to-green-50 rounded-2xl p-6 text-center shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1"
+        >
+          <h3 className="text-xl font-semibold text-gray-900">{area}</h3>
+        </div>
+      ))}
+    </div>
+
+    <p className="text-center text-gray-600 mt-10 text-lg">
+      Är ditt område inte listat? Kontakta oss så ser vi vad vi kan göra!
+    </p>
+  </div>
+</section>
 
    
 
