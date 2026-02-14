@@ -312,54 +312,63 @@ export default function Contact() {
 </section>
 
 
-      <section className="py-20 bg-gradient-to-br from-blue-50 to-green-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-4xl font-bold text-gray-900 mb-12 text-center">
-            Följ Oss på Sociala Medier
-          </h2>
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
-            <div className="bg-white rounded-2xl overflow-hidden shadow-xl">
-             <InstaFeed/>
-            </div>
+   
 
-         <div className="bg-white rounded-2xl overflow-hidden shadow-xl">
-  <iframe
-    src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D61588101928595%26mibextid%3DwwXIfr%26rdid%3Dy63wpIvTxJdqkxaF%26share_url%3Dhttps%253A%252F%252Fwww.facebook.com%252Fshare%252F1L4vYgUQ3j%252F%253Fmibextid%253DwwXIfr%23&tabs=timeline&width=340&height=500&small_header=true&adapt_container_width=true&hide_cover=false&show_facepile=true&appId"
-    width="500"
-    height="500"
-    style={{ border: "none", overflow: "hidden" }}
-    scrolling="no"
-    frameBorder="0"
-    allowFullScreen={true}
-    allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
-  ></iframe>
-</div>
+<section className="py-20 bg-gradient-to-br from-blue-50 to-green-50">
+  <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <h2 className="text-4xl font-bold text-gray-900 mb-12 text-center">
+      Följ Oss på Sociala Medier
+    </h2>
 
-          </div>
+    <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+      {/* Instagram Feed */}
+      <div className="bg-white rounded-2xl h-80 overflow-hidden shadow-xl p-4">
+        <InstaFeed />
+      </div>
 
-          <div className="mt-12 bg-white rounded-2xl p-8 shadow-xl">
-            <h3 className="text-2xl font-bold text-gray-900 mb-4">Varför Följa Oss?</h3>
-            <ul className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              <li className="flex items-start space-x-3">
-                <CheckCircle className="w-6 h-6 text-green-600 flex-shrink-0 mt-0.5" />
-                <span className="text-gray-700">Få före och efter-bilder av våra städningar</span>
-              </li>
-              <li className="flex items-start space-x-3">
-                <CheckCircle className="w-6 h-6 text-green-600 flex-shrink-0 mt-0.5" />
-                <span className="text-gray-700">Läs recensioner från nöjda kunder</span>
-              </li>
-              <li className="flex items-start space-x-3">
-                <CheckCircle className="w-6 h-6 text-green-600 flex-shrink-0 mt-0.5" />
-                <span className="text-gray-700">Få tips och tricks för hemstädning</span>
-              </li>
-              <li className="flex items-start space-x-3">
-                <CheckCircle className="w-6 h-6 text-green-600 flex-shrink-0 mt-0.5" />
-                <span className="text-gray-700">Motta exklusiva erbjudanden och rabatter</span>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </section>
+      {/* Facebook Page */}
+      <div className="bg-white h-80 rounded-2xl overflow-hidden shadow-xl p-4">
+        <iframe
+          src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D61588101928595&tabs=timeline&width=500&height=500&small_header=true&adapt_container_width=true&hide_cover=false&show_facepile=true&appId"
+          width="100%"
+          height="500"
+          style={{ border: "none", overflow: "hidden" }}
+          scrolling="no"
+          frameBorder="0"
+          allowFullScreen={true}
+          allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+          title="Nordic Pärla Facebook Page"
+        />
+      </div>
+    </div>
+
+    {/* Why Follow Us */}
+    <div className="mt-12 bg-white rounded-2xl p-8 shadow-xl">
+      <h3 className="text-2xl font-bold text-gray-900 mb-6 text-center">
+        Varför Följa Oss?
+      </h3>
+      <ul className="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <li className="flex items-start space-x-3">
+          <CheckCircle className="w-6 h-6 text-green-600 flex-shrink-0 mt-0.5" />
+          <span className="text-gray-700">Få före och efter-bilder av våra städningar</span>
+        </li>
+        <li className="flex items-start space-x-3">
+          <CheckCircle className="w-6 h-6 text-green-600 flex-shrink-0 mt-0.5" />
+          <span className="text-gray-700">Läs recensioner från nöjda kunder</span>
+        </li>
+        <li className="flex items-start space-x-3">
+          <CheckCircle className="w-6 h-6 text-green-600 flex-shrink-0 mt-0.5" />
+          <span className="text-gray-700">Få tips och tricks för hemstädning</span>
+        </li>
+        <li className="flex items-start space-x-3">
+          <CheckCircle className="w-6 h-6 text-green-600 flex-shrink-0 mt-0.5" />
+          <span className="text-gray-700">Motta exklusiva erbjudanden och rabatter</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
     </div>
   );
 }

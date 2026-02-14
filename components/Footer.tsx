@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Mail, Phone, MapPin, Sparkles, Instagram, Facebook } from "lucide-react";
+import { Mail, Phone, MapPin, Sparkles, Instagram, Facebook, Clock } from "lucide-react";
 import Image from "next/image";
 
 export default function Footer() {
@@ -12,13 +12,13 @@ export default function Footer() {
           {/* Brand */}
           <div className="col-span-1 md:col-span-2">
             <div className="flex items-center space-x-2 mb-4">
-              <div className="bg-white p-2 rounded-lg">
+              <div className=" p-2 rounded-lg group-hover:rotate-12">
                   <Image
-                              src="/logo.jpg"
+                              src="/logo.png"
                               alt="Logo"
-                              width={20}
-                              height={20}
-                              className="transition-transform duration-300 group-hover:rotate-12"/>
+                              width={60}
+                              height={60}
+                              className="transition-transform duration-300  group-hover:rotate-12"/>
               </div>
               <span className="text-2xl font-bold">Nordic Pärla</span>
             </div>
@@ -78,7 +78,11 @@ export default function Footer() {
               </li>
               <li className="flex items-start space-x-2">
                 <MapPin className="w-5 h-5 text-blue-300 flex-shrink-0 mt-0.5" />
-                <span className="text-blue-100">Sverige</span>
+                <span className="text-blue-100">Larsbergsvägen 11, 181 38 Lidingö</span>
+              </li>
+              <li className="flex items-start space-x-2">
+                <Clock className="w-5 h-5 text-blue-300 flex-shrink-0 mt-0.5" />
+                <span className="text-blue-100">Mån-Fre: 8:00-17:00</span>
               </li>
             </ul>
           </div>
