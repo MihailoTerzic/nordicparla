@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { Mail, Phone, MapPin, Sparkles, Instagram, Facebook } from "lucide-react";
+import Image from "next/image";
 
 export default function Footer() {
   return (
@@ -12,7 +13,12 @@ export default function Footer() {
           <div className="col-span-1 md:col-span-2">
             <div className="flex items-center space-x-2 mb-4">
               <div className="bg-white p-2 rounded-lg">
-                <Sparkles className="w-6 h-6 text-blue-900" />
+                  <Image
+                              src="/logo.jpg"
+                              alt="Logo"
+                              width={20}
+                              height={20}
+                              className="transition-transform duration-300 group-hover:rotate-12"/>
               </div>
               <span className="text-2xl font-bold">Nordic Pärla</span>
             </div>

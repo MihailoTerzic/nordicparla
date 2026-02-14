@@ -190,9 +190,7 @@ export default function Home() {
         </div>
       </section>
 
-  <section className='py-20 w-full flex items-center justify-center'>
-  <InstaFeed/>
-      </section>
+  
     </div>
   );
 }
