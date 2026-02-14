@@ -289,27 +289,28 @@ export default function Contact() {
       </section>
 
       <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-4xl font-bold text-gray-900 mb-12 text-center">
-            Hitta Oss på Kartan
-          </h2>
-          <div className="rounded-2xl overflow-hidden shadow-2xl h-96 md:h-96">
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d1838699.1578644274!2d15.507!3d61.92412!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ssv!2sse!4v1612345678901"
-              width="100%"
-              height="100%"
-              style={{ border: 0 }}
-              allowFullScreen
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              title="Nordic Pärla service area map"
-            />
-          </div>
-          <p className="text-center text-gray-600 mt-6 text-lg">
-            Vi täcker hela Sverige och erbjuder tjänster från norr till söder. Klicka på kartan för att utforska vårt serviceområde.
-          </p>
-        </div>
-      </section>
+  <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <h2 className="text-4xl font-bold text-gray-900 mb-12 text-center">
+      Hitta Oss på Kartan
+    </h2>
+    <div className="rounded-2xl overflow-hidden shadow-2xl h-96 md:h-96">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2034.084713850834!2d18.139490377378!3d59.34823370950714!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x465f82c45dd834ab%3A0x98e622cd1902477e!2sLarsbergsv%C3%A4gen%2011%2C%20181%2038%20Liding%C3%B6%2C%20Sweden!5e0!3m2!1sen!2srs!4v1771080134320!5m2!1sen!2srs"
+        width="100%"
+        height="100%"
+        style={{ border: 0 }}
+        allowFullScreen
+        loading="lazy"
+        referrerPolicy="no-referrer-when-downgrade"
+        title="Nordic Pärla location map"
+      />
+    </div>
+    <p className="text-center text-gray-600 mt-6 text-lg">
+      Vi täcker hela Sverige och erbjuder tjänster från norr till söder. Klicka på kartan för att utforska vårt serviceområde.
+    </p>
+  </div>
+</section>
+
 
       <section className="py-20 bg-gradient-to-br from-blue-50 to-green-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
