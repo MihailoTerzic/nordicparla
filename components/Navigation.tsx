@@ -33,7 +33,7 @@ export default function Navigation() {
             onClick={() => setIsMenuOpen(false)}
           >
             <Image
-              src="/logo.png"
+              src="/logo3cist.png"
               alt="Logo"
               width={60}
               height={60}

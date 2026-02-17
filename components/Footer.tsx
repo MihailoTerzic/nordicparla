@@ -14,7 +14,7 @@ export default function Footer() {
             <div className="flex items-center space-x-2 mb-4">
               <div className=" p-2 rounded-lg group-hover:rotate-12">
                   <Image
-                              src="/logo.png"
+                              src="/logo3cist.png"
                               alt="Logo"
                               width={60}
                               height={60}
