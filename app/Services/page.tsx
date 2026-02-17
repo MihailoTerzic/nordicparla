@@ -189,7 +189,7 @@ export default function Services() {
               <span>Ring: +46 73 782 69 23</span>
             </a>
             <a
-              href="mailto:nordicparla@gmail.com"
+              href="mailto:info@nordicparla.com"
               className="bg-green-600 text-white px-8 py-4 rounded-lg font-semibold hover:bg-green-700 transition-all shadow-lg inline-flex items-center justify-center space-x-2"
             >
               <span>Maila Oss</span>

@@ -70,10 +70,10 @@ export default function Footer() {
               <li className="flex items-center space-x-2">
                 <Mail className="w-5 h-5 text-blue-300" />
                 <a
-                  href="mailto:nordicparla@gmail.com"
+                  href="mailto:info@nordicparla.com"
                   className="text-blue-100 hover:text-white transition-colors"
                 >
-                  nordicparla@gmail.com
+                  info@nordicparla.com
                 </a>
               </li>
               <li className="flex items-start space-x-2">

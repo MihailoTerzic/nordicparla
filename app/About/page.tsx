@@ -25,9 +25,9 @@ export default function About() {
   ];
 
   const stats = [
-    { number: '500+', label: 'Nöjda Kunder' },
-    { number: '5000+', label: 'Genomförda Städningar' },
-    { number: '10+', label: 'Års Erfarenhet' },
+    { number: '100+', label: 'Nöjda Kunder' },
+    { number: '100+', label: 'Genomförda Städningar' },
+    { number: '2+', label: 'Års Erfarenhet' },
     { number: '100%', label: 'Nöjdhetsgaranti' },
   ];
 
@@ -204,7 +204,7 @@ export default function About() {
               Ring Oss: +46 73 782 69 23
             </a>
             <a
-              href="mailto:nordicparla@gmail.com"
+              href="/Contact"
               className="bg-green-600 text-white px-8 py-4 rounded-lg font-semibold hover:bg-green-700 transition-all shadow-lg"
             >
               Maila Oss

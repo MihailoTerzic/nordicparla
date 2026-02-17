@@ -209,10 +209,10 @@ export default function Pricing() {
               Ring: +46 73 782 69 23
             </a>
             <a
-              href="mailto:nordicparla@gmail.com"
+              href="mailto:info@nordicparla.com"
               className="bg-green-600 text-white px-8 py-4 rounded-lg font-semibold hover:bg-green-700 transition-all shadow-lg hover:shadow-xl"
             >
-              Maila: nordicparla@gmail.com
+              Maila: info@nordicparla.com
             </a>
           </div>
         </div>

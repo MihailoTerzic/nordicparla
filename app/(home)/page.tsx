@@ -178,10 +178,10 @@ export default function Home() {
                     +46 73 782 69 23
                   </a>
                   <a
-                    href="mailto:nordicparla@gmail.com"
+                    href="mailto:info@nordicparla.com"
                     className="text-center bg-green-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-green-700 transition-all"
                   >
-                    nordicparla@gmail.com
+                    info@nordicparla.com
                   </a>
                 </div>
               </div>

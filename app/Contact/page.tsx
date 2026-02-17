@@ -39,8 +39,8 @@ export default function Contact() {
     {
       icon: <Mail className="w-6 h-6" />,
       title: 'E-post',
-      content: 'nordicparla@gmail.com',
-      link: 'mailto:nordicparla@gmail.com',
+      content: 'info@nordicparla.com',
+      link: 'mailto:info@nordicparla.com',
     },
     {
       icon: <MapPin className="w-6 h-6" />,
