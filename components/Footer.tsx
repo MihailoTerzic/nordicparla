@@ -20,7 +20,13 @@ export default function Footer() {
                               height={60}
                               className="transition-transform duration-300  group-hover:rotate-12"/>
               </div>
-              <span className="text-2xl font-bold">Nordic Pärla</span>
+              <div className="flex flex-col items-center justify-center">
+     <span className="text-2xl font-bold">Nordic Pärla</span>
+                <span className="text-md font-light tracking-wide text-center text-gray-300">
+                  - Städning -
+                </span>
+              </div>
+         
             </div>
             <p className="text-blue-100 mb-4">
               Din partner för professionell städning. Vi gör ditt hem eller kontor skinande rent med omsorg och precision.

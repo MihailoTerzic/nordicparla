@@ -27,22 +27,29 @@ export default function Navigation() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
           {/* Logo */}
-          <Link
-            href="/"
-            className="flex items-center space-x-2 cursor-pointer group"
-            onClick={() => setIsMenuOpen(false)}
-          >
-            <Image
-              src="/logo3cist.png"
-              alt="Logo"
-              width={60}
-              height={60}
-              className="transition-transform duration-300 group-hover:rotate-12"/>
-            <span className="text-2xl font-bold bg-gradient-to-r from-blue-900 to-green-600 bg-clip-text text-transparent">
-              Nordic Pärla
-            </span>
-            
-          </Link>
+        <Link
+  href="/"
+  className="flex items-center space-x-2 cursor-pointer group"
+  onClick={() => setIsMenuOpen(false)}
+>
+  <Image
+    src="/logo3cist.png"
+    alt="Logo"
+    width={60}
+    height={60}
+    className="transition-transform duration-300 group-hover:rotate-12"
+  />
+
+  <div className="flex flex-col leading-tight items-center justify-center">
+    <span className="text-2xl font-bold bg-gradient-to-r from-blue-900 to-green-600 bg-clip-text text-transparent">
+      Nordic Pärla
+    </span>
+    <span className="text-md font-light tracking-wide text-center text-gray-500">
+      - Städning -
+    </span>
+  </div>
+</Link>
+
 
           {/* Desktop menu */}
           <div className="hidden md:flex space-x-1">
