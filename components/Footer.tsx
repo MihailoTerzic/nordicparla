@@ -25,12 +25,16 @@ export default function Footer() {
                 <span className="text-md font-light tracking-wide text-center text-gray-300">
                   - Städning -
                 </span>
-                <span className="text-md font-light tracking-wide text-center text-gray-300">
+                <span className="text-md font-light hidden md:block tracking-wide text-center text-gray-300">
                   Organisationsnummer: 559577-5700
                 </span>
               </div>
          
             </div>
+             <div className="text-md font-light text-start tracking-wide mb-3 text-center md:hidden text-gray-300">
+                  Organisationsnummer: 559577-5700
+                </div>
+                
             <p className="text-blue-100 mb-4">
               Din partner för professionell städning. Vi gör ditt hem eller kontor skinande rent med omsorg och precision.
             </p>
