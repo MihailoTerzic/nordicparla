@@ -21,9 +21,12 @@ export default function Footer() {
                               className="transition-transform duration-300  group-hover:rotate-12"/>
               </div>
               <div className="flex flex-col items-center justify-center">
-     <span className="text-2xl font-bold">Nordic Pärla</span>
+     <span className="text-2xl font-bold">Nordic Pearl AB</span>
                 <span className="text-md font-light tracking-wide text-center text-gray-300">
                   - Städning -
+                </span>
+                <span className="text-md font-light tracking-wide text-center text-gray-300">
+                  Organisationsnummer: 559577-5700
                 </span>
               </div>
          
@@ -118,7 +121,7 @@ export default function Footer() {
           </div>
 
           <p className="text-blue-200 text-center">
-            © {new Date().getFullYear()} Nordic Pärla. Alla rättigheter förbehållna.
+            © {new Date().getFullYear()} Nordic Pearl. Alla rättigheter förbehållna.
           </p>
           <p className="text-blue-200 text-center">
             Created by <a href="https://www.linkedin.com/in/mihailo-terzic/" className=" hover:text-white">TE Studio</a>.

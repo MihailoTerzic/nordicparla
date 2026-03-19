@@ -95,7 +95,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-gray-900 mb-4">
-              Varför Välja Nordic Pärla?
+              Varför Välja Nordic Pearl?
             </h2>
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">
               Vi erbjuder mer än bara städning - vi ger dig sinnesfrid och ett skinande rent hem
@@ -197,7 +197,7 @@ export default function Home() {
         Baserade i Lidingö – Arbetar i Stockholm
       </h2>
       <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-        Nordic Pärla är baserat i Lidingö men erbjuder professionella städtjänster
+        Nordic Pearl är baserat i Lidingö men erbjuder professionella städtjänster
         i flera områden runt Stockholm – alltid med samma höga kvalitet.
       </p>
     </div>

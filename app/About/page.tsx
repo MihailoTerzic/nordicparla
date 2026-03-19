@@ -52,7 +52,7 @@ export default function About() {
       <section className="bg-gradient-to-br from-blue-900 via-blue-800 to-green-700 text-white py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
-            <h1 className="text-5xl md:text-6xl font-bold mb-6">Om Nordic Pärla</h1>
+            <h1 className="text-5xl md:text-6xl font-bold mb-6">Om Nordic Pearl</h1>
             <p className="text-xl text-blue-100 max-w-3xl mx-auto">
               Din pålitliga partner för professionell städning i hela Sverige
             </p>
@@ -68,7 +68,7 @@ export default function About() {
               <h2 className="text-4xl font-bold text-gray-900 mb-6">Vår Historia</h2>
               <div className="space-y-4 text-gray-600 text-lg">
                 <p>
-                  Nordic Pärla grundades med en enkel vision: att erbjuda den bästa städtjänsten i Sverige med fokus på kvalitet, tillförlitlighet och kundnöjdhet.
+                  Nordic Pearl grundades med en enkel vision: att erbjuda den bästa städtjänsten i Sverige med fokus på kvalitet, tillförlitlighet och kundnöjdhet.
                 </p>
                 <p>
                   Genom åren har vi vuxit från ett litet lokalt företag till en av de mest betrodda städfirmorna i regionen. Vår framgång bygger på vårt engagemang för excellens och vår förmåga att leverera exceptionella resultat varje gång.
@@ -169,7 +169,7 @@ export default function About() {
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-gray-900 mb-4">Nordic Pärla i Siffror</h2>
+            <h2 className="text-4xl font-bold text-gray-900 mb-4">Nordic Pearl i Siffror</h2>
           </div>
 
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-8">

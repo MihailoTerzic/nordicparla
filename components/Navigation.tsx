@@ -42,7 +42,7 @@ export default function Navigation() {
 
   <div className="flex flex-col leading-tight items-center justify-center">
     <span className="text-2xl font-bold bg-gradient-to-r from-blue-900 to-green-600 bg-clip-text text-transparent">
-      Nordic Pärla
+      Nordic Pearl AB
     </span>
     <span className="text-md font-light tracking-wide text-center text-gray-500">
       - Städning -

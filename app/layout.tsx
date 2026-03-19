@@ -16,8 +16,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Nordic Pärla AB - Professionell Städning i Sverige",
-  description: "Nordic Pärla AB erbjuder professionell städning för både hem och kontor i Sverige. Vi är dedikerade till att göra ditt utrymme skinande rent med omsorg och precision. Kontakta oss idag för en kostnadsfri offert!",
+  title: "Nordic Pearl AB - Professionell Städning i Sverige",
+  description: "Nordic Pearl AB erbjuder professionell städning för både hem och kontor i Sverige. Vi är dedikerade till att göra ditt utrymme skinande rent med omsorg och precision. Kontakta oss idag för en kostnadsfri offert!",
 };
 
 export default function RootLayout({
