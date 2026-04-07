@@ -1,220 +1,190 @@
-import { Check, Star, Sparkles, Info } from 'lucide-react';
+import { Check, Sparkles } from 'lucide-react';
+import PriceList from './PriceList';
+import PriceCalculator from './PriceCalculator';
 
 export default function Pricing() {
-  const packages = [
+  const pricing = [
     {
-      name: 'Basic',
-      description: 'Perfekt för mindre hem och lägenheter',
-      price: '399',
-      unit: 'kr/timme',
-      features: [
-        'Damning och dammtorkning',
-        'Dammsugning och mopping',
-        'Grundlig kök- och badrumsstädning',
-        'Sophantering',
-        'Flexibel bokning',
-        'Miljövänliga produkter',
+      title: 'Flyttstädning',
+      data: [
+        { range: '0–19 m²', price: '1790 kr' },
+        { range: '20–29 m²', price: '1890 kr' },
+        { range: '30–39 m²', price: '1990 kr' },
+        { range: '40–49 m²', price: '2390 kr' },
+        { range: '50–59 m²', price: '2690 kr' },
+        { range: '60–69 m²', price: '2890 kr' },
+        { range: '70–79 m²', price: '2990 kr' },
+        { range: '80–89 m²', price: '3190 kr' },
+        { range: '90–99 m²', price: '3490 kr' },
+        { range: '100–109 m²', price: '3690 kr' },
+        { range: '110–119 m²', price: '4190 kr' },
+        { range: '120–129 m²', price: '4299 kr' },
+        { range: '130–139 m²', price: '4590 kr' },
+        { range: '140–149 m²', price: '4790 kr' },
+        { range: '150+ m²', price: '33 kr/m²' },
       ],
-      highlighted: false,
-      color: 'from-blue-600 to-blue-700',
     },
     {
-      name: 'Premium',
-      description: 'Mest populära paketet för familjer',
-      price: '599',
-      unit: 'kr/timme',
-      features: [
-        'Allt i Basic-paketet',
-        'Fönsterputs (invändigt)',
-        'Möbeldamning under kuddar',
-        'Extra uppmärksamhet på detaljer',
-        'Prioriterad bokning',
-        'Samma städare varje gång',
+      title: 'Storstädning',
+      data: [
+        { range: '0–19 m²', price: '2090 kr' },
+        { range: '20–29 m²', price: '2190 kr' },
+        { range: '30–39 m²', price: '2290 kr' },
+        { range: '40–49 m²', price: '2790 kr' },
+        { range: '50–59 m²', price: '3190 kr' },
+        { range: '60–69 m²', price: '3290 kr' },
+        { range: '70–79 m²', price: '3390 kr' },
+        { range: '80–89 m²', price: '3690 kr' },
+        { range: '90–99 m²', price: '3990 kr' },
+        { range: '100–109 m²', price: '4290 kr' },
+        { range: '110–119 m²', price: '4690 kr' },
+        { range: '120–129 m²', price: '4990 kr' },
+        { range: '130–139 m²', price: '5290 kr' },
+        { range: '140–149 m²', price: '5590 kr' },
+        { range: '150+ m²', price: '39 kr/m²' },
       ],
-      highlighted: true,
-      color: 'from-green-600 to-green-700',
     },
     {
-      name: 'Deluxe',
-      description: 'Total omsorg för ditt hem',
-      price: '799',
-      unit: 'kr/timme',
-      features: [
-        'Allt i Premium-paketet',
-        'Fönsterputs (in- och utvändigt)',
-        'Vitvaror (ugn, kyl, mikro)',
-        'Garderober och förvaringsutrymmen',
-        'Bakom och under alla möbler',
-        'Kvalitetskontroll efter städning',
+      title: 'Visningsstädning',
+      data: [
+        { range: '0–50 m²', price: '47 kr/m²' },
+        { range: '51–100 m²', price: '37 kr/m²' },
+        { range: '101+ m²', price: '35 kr/m²' },
       ],
-      highlighted: false,
-      color: 'from-blue-800 to-green-700',
     },
-  ];
-
-  const additionalServices = [
-    { service: 'Flyttstädning', price: 'Från 3,500 kr' },
-    { service: 'Storstädning', price: 'Från 2,500 kr' },
-    { service: 'Kontorsstädning', price: 'Från 450 kr/timme' },
-    { service: 'Fönsterputs (separat)', price: 'Från 35 kr/fönster' },
-    { service: 'Mattvätt', price: 'Från 150 kr/m²' },
-    { service: 'Byggstädning', price: 'På förfrågan' },
+    {
+    title: 'Hemstädning (Abonnemang)',
+    data: [
+      { range: '1 gång per månad', price: '270 kr/h inkl. moms' },
+      { range: '2 gånger per månad', price: '250 kr/h inkl. moms' },
+      { range: '4 gånger per månad', price: '230 kr/h inkl. moms' },
+      { range: 'Enstaka (kundens material)', price: '310 kr/h inkl. moms' },
+      { range: 'Enstaka (företags material)', price: '350 kr/h inkl. moms' },
+    ],
+  },
+  {
+    title: 'Kontorsstädning',
+    data: [
+      { range: 'Dagtid (06:00–18:00)', price: 'fr. 380 kr/h exkl. moms' },
+      { range: 'Kväll/Natt (18:00–06:00)', price: 'fr. 500 kr/h exkl. moms' },
+      { range: 'Fönsterputs (standard)', price: '60 kr/st inkl. RUT' },
+    ],
+  },
+  {
+    title: 'Flytt- & Storstädning',
+    data: [
+      { range: 'Flyttstädning (0–19 m²)', price: '1790 kr' },
+      { range: 'Storstädning (0–19 m²)', price: '2090 kr' },
+      { range: 'Flyttstädning (150+ m²)', price: '33 kr/m²' },
+      { range: 'Storstädning (150+ m²)', price: '39 kr/m²' },
+    ],
+  },
   ];
 
   return (
     <div>
-      <section className="bg-gradient-to-br from-blue-900 via-blue-800 to-green-700 text-white py-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center">
-            <h1 className="text-5xl md:text-6xl font-bold mb-6">Priser</h1>
-            <p className="text-xl text-blue-100 max-w-3xl mx-auto">
-              Transparenta och konkurrenskraftiga priser för professionell städning
-            </p>
-          </div>
-        </div>
+      {/* HERO */}
+      <section className="bg-gradient-to-br from-blue-900 to-green-700 text-white py-20 text-center">
+        <h1 className="text-5xl font-bold mb-4">Priser</h1>
+        <p className="text-xl text-blue-100">
+          Transparenta priser – alltid efter RUT-avdrag
+        </p>
       </section>
 
+      
+     
+
+      {/* PRICING */}
+      <section className="py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4 grid md:grid-cols-3 gap-10">
+          {pricing.map((item, index) => (
+            <PriceList
+              key={item.title}
+              title={item.title}
+              data={item.data}
+            />
+          ))}
+        </div>
+
+        <p className="text-center text-gray-500 mt-10">
+          Alla priser är inkl. moms och efter RUT-avdrag.
+        </p>
+      </section>
+
+       <section className="py-20 bg-gray-50">
+  <PriceCalculator />
+</section>
+
+      {/* BONUS */}
       <section className="py-20 bg-gradient-to-br from-blue-50 to-green-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
-            <h2 className="text-4xl font-bold text-gray-900 mb-4">
-              Välj Ditt Paket
-            </h2>
-            <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-              Alla paket inkluderar professionell städning med försäkrade medarbetare
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-12">
-            {packages.map((pkg, index) => (
-              <div
-                key={index}
-                className={`bg-white rounded-2xl shadow-xl overflow-hidden transform transition-all hover:-translate-y-2 ${
-                  pkg.highlighted ? 'ring-4 ring-green-500 scale-105' : ''
-                }`}
-              >
-                {pkg.highlighted && (
-                  <div className="bg-gradient-to-r from-green-600 to-green-700 text-white text-center py-2 font-semibold flex items-center justify-center space-x-2">
-                    <Star className="w-4 h-4" />
-                    <span>MEST POPULÄR</span>
-                    <Star className="w-4 h-4" />
-                  </div>
-                )}
-
-                <div className={`bg-gradient-to-r ${pkg.color} text-white p-8`}>
-                  <h3 className="text-3xl font-bold mb-2">{pkg.name}</h3>
-                  <p className="text-blue-100 mb-6">{pkg.description}</p>
-                  <div className="flex items-baseline mb-2">
-                    <span className="text-5xl font-bold">{pkg.price}</span>
-                    <span className="text-xl ml-2 text-blue-100">{pkg.unit}</span>
-                  </div>
-                </div>
-
-                <div className="p-8">
-                  <ul className="space-y-4 mb-8">
-                    {pkg.features.map((feature, idx) => (
-                      <li key={idx} className="flex items-start space-x-3">
-                        <Check className="w-6 h-6 text-green-600 flex-shrink-0" />
-                        <span className="text-gray-700">{feature}</span>
-                      </li>
-                    ))}
-                  </ul>
-
-                  <a
-                    href="tel:+46737826923"
-                    className={`block w-full text-center py-4 rounded-lg font-semibold transition-all shadow-lg hover:shadow-xl ${
-                      pkg.highlighted
-                        ? 'bg-gradient-to-r from-green-600 to-green-700 text-white hover:from-green-700 hover:to-green-800'
-                        : 'bg-blue-900 text-white hover:bg-blue-800'
-                    }`}
-                  >
-                    Boka Nu
-                  </a>
-                </div>
+        <div className="max-w-4xl mx-auto px-4">
+          <div className="rounded-3xl shadow-xl p-10 text-center border border-gray-100">
+            <div className="flex justify-center mb-4">
+              <div className="bg-gradient-to-r from-green-500 to-green-600 p-4 rounded-full shadow-lg">
+                <Sparkles className="w-8 h-8 text-white" />
               </div>
-            ))}
-          </div>
+            </div>
 
-          <div className="bg-blue-100 border-l-4 border-blue-600 p-6 rounded-lg flex items-start space-x-4">
-            <Info className="w-6 h-6 text-blue-600 flex-shrink-0 mt-1" />
-            <div>
-              <h4 className="font-semibold text-blue-900 mb-2">Minsta bokningstid</h4>
-              <p className="text-blue-800">
-                Vi har en minsta bokningstid på 3 timmar för att säkerställa högsta kvalitet på städningen. För större hem eller storstädning rekommenderar vi längre bokningstider.
-              </p>
+            <h2 className="text-3xl font-bold text-gray-900 mb-4">
+              Rabatter & Erbjudanden
+            </h2>
+
+            <p className="text-gray-600 mb-8">
+              Få mer värde med våra förmånliga erbjudanden
+            </p>
+
+            <div className="space-y-4 max-w-md mx-auto text-left">
+              <div className="flex items-center justify-between bg-white rounded-xl px-4 py-3">
+                <div className="flex items-center space-x-3">
+                  <Check className="text-green-600" />
+                  <span>Veckostädning</span>
+                </div>
+                <span className="font-semibold text-green-600">-10%</span>
+              </div>
+
+              <div className="flex items-center justify-between bg-white rounded-xl px-4 py-3">
+                <div className="flex items-center space-x-3">
+                  <Check className="text-green-600" />
+                  <span>Varannan vecka</span>
+                </div>
+                <span className="font-semibold text-green-600">-15%</span>
+              </div>
+
+              <div className="flex items-center justify-between bg-white rounded-xl px-4 py-3">
+                <div className="flex items-center space-x-3">
+                  <Check className="text-green-600" />
+                  <span>Nya kunder</span>
+                </div>
+                <span className="font-semibold text-blue-900">
+                  Specialpris
+                </span>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
-      <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
-            <h2 className="text-4xl font-bold text-gray-900 mb-4">
-              Tilläggstjänster
-            </h2>
-            <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-              Skräddarsydda lösningar för specifika behov
-            </p>
-          </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
-            {additionalServices.map((item, index) => (
-              <div
-                key={index}
-                className="bg-gradient-to-br from-blue-50 to-green-50 p-6 rounded-xl shadow-md hover:shadow-lg transition-all"
-              >
-                <h3 className="font-semibold text-gray-900 mb-2 text-lg">
-                  {item.service}
-                </h3>
-                <p className="text-blue-900 font-bold text-xl">{item.price}</p>
-              </div>
-            ))}
-          </div>
+      {/* CTA */}
+      <section className="py-20 text-center bg-white">
+        <h2 className="text-4xl font-bold mb-4">Få en gratis offert</h2>
+        <p className="text-gray-600 mb-6">
+          Kontakta oss så hjälper vi dig direkt
+        </p>
 
-          <div className="mt-12 bg-gradient-to-r from-blue-900 to-green-700 text-white p-8 rounded-2xl text-center max-w-3xl mx-auto">
-            <Sparkles className="w-12 h-12 mx-auto mb-4" />
-            <h3 className="text-2xl font-bold mb-4">Rabatter & Erbjudanden</h3>
-            <ul className="text-left space-y-3 text-blue-100 max-w-md mx-auto">
-              <li className="flex items-center space-x-3">
-                <Check className="w-5 h-5 text-green-300" />
-                <span>10% rabatt vid fast bokning (varje vecka)</span>
-              </li>
-              <li className="flex items-center space-x-3">
-                <Check className="w-5 h-5 text-green-300" />
-                <span>15% rabatt vid bokning varannan vecka</span>
-              </li>
-              <li className="flex items-center space-x-3">
-                <Check className="w-5 h-5 text-green-300" />
-                <span>Första gången kund? Ring för specialerbjudande!</span>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <section className="py-20 bg-gradient-to-br from-blue-50 to-green-50">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-4xl font-bold text-gray-900 mb-6">
-            Få Din Kostnadsfria Offert
-          </h2>
-          <p className="text-xl text-gray-600 mb-8">
-            Kontakta oss idag så hjälper vi dig att hitta den perfekta städlösningen för just dina behov och budget
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a
-              href="tel:+46737826923"
-              className="bg-blue-900 text-white px-8 py-4 rounded-lg font-semibold hover:bg-blue-800 transition-all shadow-lg hover:shadow-xl"
-            >
-              Ring: +46 73 782 69 23
-            </a>
-            <a
-              href="mailto:info@nordicparla.com"
-              className="bg-green-600 text-white px-8 py-4 rounded-lg font-semibold hover:bg-green-700 transition-all shadow-lg hover:shadow-xl"
-            >
-              Maila: info@nordicparla.com
-            </a>
-          </div>
+        <div className="flex flex-col sm:flex-row gap-4 justify-center">
+          <a
+            href="tel:+46737826923"
+            className="bg-blue-900 text-white px-6 py-3 rounded-xl"
+          >
+            Ring oss
+          </a>
+          <a
+            href="mailto:info@nordicparla.com"
+            className="bg-green-600 text-white px-6 py-3 rounded-xl"
+          >
+            Skicka mail
+          </a>
         </div>
       </section>
     </div>
