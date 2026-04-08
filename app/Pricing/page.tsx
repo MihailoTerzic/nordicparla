@@ -62,6 +62,7 @@ export default function Pricing() {
       { range: 'Enstaka (företags material)', price: '350 kr/h inkl. moms' },
     ],
   },
+/*
   {
     title: 'Kontorsstädning',
     data: [
@@ -70,6 +71,8 @@ export default function Pricing() {
       { range: 'Fönsterputs (standard)', price: '60 kr/st inkl. RUT' },
     ],
   },
+  */
+/*
   {
     title: 'Flytt- & Storstädning',
     data: [
@@ -78,7 +81,7 @@ export default function Pricing() {
       { range: 'Flyttstädning (150+ m²)', price: '33 kr/m²' },
       { range: 'Storstädning (150+ m²)', price: '39 kr/m²' },
     ],
-  },
+  }, */
   ];
 
   return (
@@ -90,6 +93,7 @@ export default function Pricing() {
           Transparenta priser – alltid efter RUT-avdrag
         </p>
       </section>
+
 
       
      
@@ -106,63 +110,52 @@ export default function Pricing() {
           ))}
         </div>
 
-        <p className="text-center text-gray-500 mt-10">
-          Alla priser är inkl. moms och efter RUT-avdrag.
-        </p>
+        
       </section>
+
+
+      <section className="py-10 px-4 bg-gray-50 rounded-2xl shadow-sm">
+  <div className="max-w-3xl mx-auto text-gray-900">
+    
+    <h2 className="text-2xl font-semibold mb-6 text-center">
+      Kontorsstädning
+    </h2>
+
+    <div className="space-y-6">
+
+      <div className="flex justify-between items-center border-b pb-3">
+        <div>
+          <p className="font-medium">Dagtid</p>
+          <p className="text-sm text-gray-500">(06:00–18:00)</p>
+        </div>
+        <p className="font-semibold">fr. 380 kr/h exkl. moms</p>
+      </div>
+
+      <div className="flex justify-between items-center border-b pb-3">
+        <div>
+          <p className="font-medium">Kväll/Natt</p>
+          <p className="text-sm text-gray-500">(18:00–06:00)</p>
+        </div>
+        <p className="font-semibold">fr. 500 kr/h exkl. moms</p>
+      </div>
+
+      <div className="flex justify-between items-center">
+        <p className="font-medium">Fönsterputs (standard)</p>
+        <p className="font-semibold">60 kr/st inkl. RUT</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
 
        <section className="py-20 bg-gray-50">
   <PriceCalculator />
 </section>
 
-      {/* BONUS */}
-      <section className="py-20 bg-gradient-to-br from-blue-50 to-green-50">
-        <div className="max-w-4xl mx-auto px-4">
-          <div className="rounded-3xl shadow-xl p-10 text-center border border-gray-100">
-            <div className="flex justify-center mb-4">
-              <div className="bg-gradient-to-r from-green-500 to-green-600 p-4 rounded-full shadow-lg">
-                <Sparkles className="w-8 h-8 text-white" />
-              </div>
-            </div>
 
-            <h2 className="text-3xl font-bold text-gray-900 mb-4">
-              Rabatter & Erbjudanden
-            </h2>
 
-            <p className="text-gray-600 mb-8">
-              Få mer värde med våra förmånliga erbjudanden
-            </p>
-
-            <div className="space-y-4 max-w-md mx-auto text-left">
-              <div className="flex items-center justify-between bg-white rounded-xl px-4 py-3">
-                <div className="flex items-center space-x-3">
-                  <Check className="text-green-600" />
-                  <span>Veckostädning</span>
-                </div>
-                <span className="font-semibold text-green-600">-10%</span>
-              </div>
-
-              <div className="flex items-center justify-between bg-white rounded-xl px-4 py-3">
-                <div className="flex items-center space-x-3">
-                  <Check className="text-green-600" />
-                  <span>Varannan vecka</span>
-                </div>
-                <span className="font-semibold text-green-600">-15%</span>
-              </div>
-
-              <div className="flex items-center justify-between bg-white rounded-xl px-4 py-3">
-                <div className="flex items-center space-x-3">
-                  <Check className="text-green-600" />
-                  <span>Nya kunder</span>
-                </div>
-                <span className="font-semibold text-blue-900">
-                  Specialpris
-                </span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+     
 
 
       {/* CTA */}

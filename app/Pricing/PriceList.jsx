@@ -18,9 +18,15 @@ export default function PriceList({ title, data }) {
       "
     >
       {/* TITLE */}
-      <h3 className="text-xl font-semibold mb-5 text-gray-900">
-        {title}
-      </h3>
+     <h3 className="text-xl font-semibold mb-5 text-gray-900">
+  {title}
+  {['Flyttstädning', 'Storstädning', 'Visningsstädning'].includes(title) && (
+    <p className="text-center text-sm text-start text-gray-500 font-light">
+      Alla priser är inkl. moms och efter RUT-avdrag.
+    </p>
+  )}
+</h3>
+      
 
       {/* LIST */}
       <ul className="space-y-3 text-sm">

@@ -49,14 +49,21 @@ export default function Footer() {
                   Hem
                 </Link>
               </li>
+                <li>
+                <Link href="/About" className="text-blue-100 hover:text-white transition-colors">
+                  Om Oss
+                </Link>
+              </li>
+              {/* <li>}
               <li>
                 <Link href="/Services" className="text-blue-100 hover:text-white transition-colors">
                   Tjänster
                 </Link>
-              </li>
+              </li> */}
+              
               <li>
                 <Link href="/Pricing" className="text-blue-100 hover:text-white transition-colors">
-                  Priser
+                  Tjänster
                 </Link>
               </li>
               <li>

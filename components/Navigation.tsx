@@ -13,8 +13,8 @@ export default function Navigation() {
   const menuItems = [
     { href: "/", label: "Hem" },
     { href: "/About", label: "Om Oss" },
-    { href: "/Services", label: "Tjänster" },
-    { href: "/Pricing", label: "Priser" },
+  //  { href: "/Services", label: "Tjänster" },
+    { href: "/Pricing", label: "Tjänster" },
    // { href: "/Gallery", label: "Galleri" },
     { href: "/Contact", label: "Kontakt" },
   ];
