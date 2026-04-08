@@ -66,20 +66,20 @@ export default function Pricing() {
     title: 'Fönsterputs',
     data: [
      
-     // { range: 'Fönsterputs (standard)', price: '60 kr/st inkl. RUT' },
-      { range: 'Pris för fönsterputsning av 60 kvm inkl. moms efter RUT-avdrag per varje standardfönster' },
+      { range: 'Fönsterputs (standard)', price: '60 kr/st inkl. RUT' },
+    // { range: 'Pris för fönsterputsning av 60 kvm inkl. moms efter RUT-avdrag per varje standardfönster' },
     ],
   },
-/*
+
   {
     title: 'Kontorsstädning',
     data: [
       { range: 'Dagtid (06:00–18:00)', price: 'fr. 380 kr/h exkl. moms' },
       { range: 'Kväll/Natt (18:00–06:00)', price: 'fr. 500 kr/h exkl. moms' },
-      { range: 'Fönsterputs (standard)', price: '60 kr/st inkl. RUT' },
+      
     ],
   },
-  */
+  
 /*
   {
     title: 'Flytt- & Storstädning',
@@ -102,35 +102,7 @@ export default function Pricing() {
         </p>
       </section>
 
-    <section className="py-10 px-4  rounded-2xl shadow-sm">
-  <div className="max-w-3xl mx-auto text-gray-900">
-    
-    <h2 className="text-2xl font-semibold mb-6 text-center">
-      Kontorsstädning
-    </h2>
-
-    <div className="space-y-6">
-
-      <div className="flex justify-between items-center border-b pb-3">
-        <div>
-          <p className="font-medium">Dagtid</p>
-          <p className="text-sm text-gray-500">(06:00–18:00)</p>
-        </div>
-        <p className="font-semibold">fr. 380 kr/h exkl. moms</p>
-      </div>
-
-      <div className="flex justify-between items-center border-b pb-3">
-        <div>
-          <p className="font-medium">Kväll/Natt</p>
-          <p className="text-sm text-gray-500">(18:00–06:00)</p>
-        </div>
-        <p className="font-semibold">fr. 500 kr/h exkl. moms</p>
-      </div>
-
-    </div>
-
-  </div>
-</section>
+  
       
      
 
