@@ -112,7 +112,7 @@ export default function Footer() {
         <div className="border-t border-blue-700 mt-8 pt-8">
           <div className="flex justify-center items-center space-x-6 mb-6">
             <a
-              href="https://instagram.com/nordicparla"
+              href="https://instagram.com/nordicpearlab"
               target="_blank"
               rel="noopener noreferrer"
               className="text-blue-200 hover:text-white transition-colors transform hover:scale-110"

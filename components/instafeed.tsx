@@ -7,7 +7,7 @@ export default function InstaFeed() {
       <blockquote
         className="instagram-media"
         data-instgrm-captioned
-        data-instgrm-permalink="https://www.instagram.com/p/DUlDk0LiPG_/?utm_source=ig_embed&utm_campaign=loading"
+        data-instgrm-permalink="https://www.instagram.com/nordicpearlab"
         data-instgrm-version="14"
         style={{
           background: "#FFF",
@@ -23,7 +23,7 @@ export default function InstaFeed() {
       >
         <div style={{ padding: "16px" }}>
           <a
-            href="https://www.instagram.com/p/DUlDk0LiPG_/?utm_source=ig_embed&utm_campaign=loading"
+            href="https://www.instagram.com/nordicpearlab"
             style={{
               background: "#FFFFFF",
               lineHeight: 0,
