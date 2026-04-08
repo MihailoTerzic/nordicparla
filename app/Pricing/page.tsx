@@ -62,6 +62,14 @@ export default function Pricing() {
       { range: 'Enstaka (företags material)', price: '350 kr/h inkl. moms' },
     ],
   },
+   {
+    title: 'Fönsterputs',
+    data: [
+     
+     // { range: 'Fönsterputs (standard)', price: '60 kr/st inkl. RUT' },
+      { range: 'Pris för fönsterputsning av 60 kvm inkl. moms efter RUT-avdrag per varje standardfönster' },
+    ],
+  },
 /*
   {
     title: 'Kontorsstädning',
@@ -88,33 +96,13 @@ export default function Pricing() {
     <div>
       {/* HERO */}
       <section className="bg-gradient-to-br from-blue-900 to-green-700 text-white py-20 text-center">
-        <h1 className="text-5xl font-bold mb-4">Priser</h1>
+        <h1 className="text-5xl font-bold mb-4">Tjänster</h1>
         <p className="text-xl text-blue-100">
           Transparenta priser – alltid efter RUT-avdrag
         </p>
       </section>
 
-
-      
-     
-
-      {/* PRICING */}
-      <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 grid md:grid-cols-3 gap-10">
-          {pricing.map((item, index) => (
-            <PriceList
-              key={item.title}
-              title={item.title}
-              data={item.data}
-            />
-          ))}
-        </div>
-
-        
-      </section>
-
-
-      <section className="py-10 px-4 bg-gray-50 rounded-2xl shadow-sm">
+    <section className="py-10 px-4  rounded-2xl shadow-sm">
   <div className="max-w-3xl mx-auto text-gray-900">
     
     <h2 className="text-2xl font-semibold mb-6 text-center">
@@ -139,15 +127,30 @@ export default function Pricing() {
         <p className="font-semibold">fr. 500 kr/h exkl. moms</p>
       </div>
 
-      <div className="flex justify-between items-center">
-        <p className="font-medium">Fönsterputs (standard)</p>
-        <p className="font-semibold">60 kr/st inkl. RUT</p>
-      </div>
-
     </div>
 
   </div>
 </section>
+      
+     
+
+      {/* PRICING */}
+      <section className="py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4 grid md:grid-cols-3 gap-10">
+          {pricing.map((item, index) => (
+            <PriceList
+              key={item.title}
+              title={item.title}
+              data={item.data}
+            />
+          ))}
+        </div>
+
+        
+      </section>
+
+
+  
 
        <section className="py-20 bg-gray-50">
   <PriceCalculator />

@@ -18,7 +18,7 @@ export default function PriceList({ title, data }) {
       "
     >
       {/* TITLE */}
-     <h3 className="text-xl font-semibold mb-5 text-gray-900">
+     <h3 className="text-xl font-semibold mb-5 border-b border-gray-200 pb-2 text-gray-900">
   {title}
   {['Flyttstädning', 'Storstädning', 'Visningsstädning'].includes(title) && (
     <p className="text-center text-sm text-start text-gray-500 font-light">
