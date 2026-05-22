@@ -5,7 +5,7 @@ import PriceCalculator from './PriceCalculator';
 export default function Pricing() {
   const pricing = [
     {
-      title: 'Flyttstädning',
+      title: `Flyttstädning`,
       data: [
         { range: '0–19 m²', price: '1790 kr' },
         { range: '20–29 m²', price: '1890 kr' },

@@ -18,16 +18,21 @@ export default function PriceList({ title, data }) {
       "
     >
       {/* TITLE */}
-     <h3 className="text-xl font-semibold mb-5 border-b border-gray-200 pb-2 text-gray-900">
+<h3 className="text-xl font-semibold mb-5 border-b border-gray-200 pb-2 text-gray-900">
   {title}
-  {['Flyttstädning', 'Storstädning', 'Visningsstädning'].includes(title) && (
-    <p className="text-center text-sm text-start text-gray-500 font-light">
+
+  {['Storstädning', 'Visningsstädning'].includes(title) && (
+    <p className="text-start text-sm text-gray-500 font-light">
       Alla priser är inkl. moms och efter RUT-avdrag.
     </p>
   )}
-</h3>
-      
 
+  {['Flyttstädning'].includes(title) && (
+    <p className="text-start text-sm text-gray-500 font-light">
+      Utan Fönster
+    </p>
+  )}
+</h3>
       {/* LIST */}
       <ul className="space-y-3 text-sm">
         <AnimatePresence initial={false}>
